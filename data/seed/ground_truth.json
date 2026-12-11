@@ -1,0 +1,612 @@
+{
+  "synthetic": true,
+  "start": "2026-09-07",
+  "sessions": [
+    {
+      "session_id": "u_1_uc1_1",
+      "workflow": "uc1",
+      "started_at": "2026-09-07T13:00:00+00:00",
+      "expected": "mined",
+      "signature": [
+        "file.open:xlsx",
+        "table.rename:cols",
+        "table.dropna",
+        "table.cast",
+        "table.pivot:2col",
+        "chart.bar",
+        "export.html"
+      ]
+    },
+    {
+      "session_id": "u_1_uc1_2",
+      "workflow": "uc1",
+      "started_at": "2026-09-14T13:00:00+00:00",
+      "expected": "mined",
+      "signature": [
+        "file.open:xlsx",
+        "table.rename:cols",
+        "table.dropna",
+        "table.cast",
+        "table.pivot:2col",
+        "chart.bar",
+        "export.html"
+      ]
+    },
+    {
+      "session_id": "u_1_uc1_3",
+      "workflow": "uc1",
+      "started_at": "2026-09-21T13:00:00+00:00",
+      "expected": "mined",
+      "signature": [
+        "file.open:xlsx",
+        "table.rename:cols",
+        "table.dropna",
+        "table.cast",
+        "table.pivot:2col",
+        "chart.bar",
+        "export.html"
+      ]
+    },
+    {
+      "session_id": "u_1_uc3_1",
+      "workflow": "uc3",
+      "started_at": "2026-09-07T14:00:00+00:00",
+      "expected": "mined",
+      "signature": [
+        "web.fetch:html",
+        "web.extract:list",
+        "table.dedupe",
+        "table.compare",
+        "export.html",
+        "slack.post"
+      ]
+    },
+    {
+      "session_id": "u_1_uc3_2",
+      "workflow": "uc3",
+      "started_at": "2026-09-08T14:00:00+00:00",
+      "expected": "mined",
+      "signature": [
+        "web.fetch:html",
+        "web.extract:list",
+        "table.dedupe",
+        "table.compare",
+        "export.html",
+        "slack.post"
+      ]
+    },
+    {
+      "session_id": "u_1_uc3_3",
+      "workflow": "uc3",
+      "started_at": "2026-09-09T14:00:00+00:00",
+      "expected": "mined",
+      "signature": [
+        "web.fetch:html",
+        "web.extract:list",
+        "table.dedupe",
+        "table.compare",
+        "export.html",
+        "slack.post"
+      ]
+    },
+    {
+      "session_id": "u_1_uc3_4",
+      "workflow": "uc3",
+      "started_at": "2026-09-10T14:00:00+00:00",
+      "expected": "mined",
+      "signature": [
+        "web.fetch:html",
+        "web.extract:list",
+        "table.dedupe",
+        "table.compare",
+        "export.html",
+        "slack.post"
+      ]
+    },
+    {
+      "session_id": "u_1_uc3_5",
+      "workflow": "uc3",
+      "started_at": "2026-09-11T14:00:00+00:00",
+      "expected": "mined",
+      "signature": [
+        "web.fetch:html",
+        "web.extract:list",
+        "table.dedupe",
+        "table.compare",
+        "export.html",
+        "slack.post"
+      ]
+    },
+    {
+      "session_id": "u_1_uc3_6",
+      "workflow": "uc3",
+      "started_at": "2026-09-14T14:00:00+00:00",
+      "expected": "mined",
+      "signature": [
+        "web.fetch:html",
+        "web.extract:list",
+        "table.dedupe",
+        "table.compare",
+        "export.html",
+        "slack.post"
+      ]
+    },
+    {
+      "session_id": "u_1_uc3_7",
+      "workflow": "uc3",
+      "started_at": "2026-09-15T14:00:00+00:00",
+      "expected": "mined",
+      "signature": [
+        "web.fetch:html",
+        "web.extract:list",
+        "table.dedupe",
+        "table.compare",
+        "export.html",
+        "slack.post"
+      ]
+    },
+    {
+      "session_id": "u_1_uc3_8",
+      "workflow": "uc3",
+      "started_at": "2026-09-16T14:00:00+00:00",
+      "expected": "mined",
+      "signature": [
+        "web.fetch:html",
+        "web.extract:list",
+        "table.dedupe",
+        "table.compare",
+        "export.html",
+        "slack.post"
+      ]
+    },
+    {
+      "session_id": "u_1_uc3_9",
+      "workflow": "uc3",
+      "started_at": "2026-09-17T14:00:00+00:00",
+      "expected": "mined",
+      "signature": [
+        "web.fetch:html",
+        "web.extract:list",
+        "table.dedupe",
+        "table.compare",
+        "export.html",
+        "slack.post"
+      ]
+    },
+    {
+      "session_id": "u_1_uc3_10",
+      "workflow": "uc3",
+      "started_at": "2026-09-18T14:00:00+00:00",
+      "expected": "mined",
+      "signature": [
+        "web.fetch:html",
+        "web.extract:list",
+        "table.dedupe",
+        "table.compare",
+        "export.html",
+        "slack.post"
+      ]
+    },
+    {
+      "session_id": "u_1_uc3_11",
+      "workflow": "uc3",
+      "started_at": "2026-09-21T14:00:00+00:00",
+      "expected": "mined",
+      "signature": [
+        "web.fetch:html",
+        "web.extract:list",
+        "table.dedupe",
+        "table.compare",
+        "export.html",
+        "slack.post"
+      ]
+    },
+    {
+      "session_id": "u_1_uc3_12",
+      "workflow": "uc3",
+      "started_at": "2026-09-22T14:00:00+00:00",
+      "expected": "mined",
+      "signature": [
+        "web.fetch:html",
+        "web.extract:list",
+        "table.dedupe",
+        "table.compare",
+        "export.html",
+        "slack.post"
+      ]
+    },
+    {
+      "session_id": "u_1_uc3_13",
+      "workflow": "uc3",
+      "started_at": "2026-09-23T14:00:00+00:00",
+      "expected": "mined",
+      "signature": [
+        "web.fetch:html",
+        "web.extract:list",
+        "table.dedupe",
+        "table.compare",
+        "export.html",
+        "slack.post"
+      ]
+    },
+    {
+      "session_id": "u_1_uc3_14",
+      "workflow": "uc3",
+      "started_at": "2026-09-24T14:00:00+00:00",
+      "expected": "mined",
+      "signature": [
+        "web.fetch:html",
+        "web.extract:list",
+        "table.dedupe",
+        "table.compare",
+        "export.html",
+        "slack.post"
+      ]
+    },
+    {
+      "session_id": "u_1_uc3_15",
+      "workflow": "uc3",
+      "started_at": "2026-09-25T14:00:00+00:00",
+      "expected": "mined",
+      "signature": [
+        "web.fetch:html",
+        "web.extract:list",
+        "table.dedupe",
+        "table.compare",
+        "export.html",
+        "slack.post"
+      ]
+    },
+    {
+      "session_id": "u_1_uc2_1",
+      "workflow": "uc2",
+      "started_at": "2026-09-07T15:00:00+00:00",
+      "expected": "mined",
+      "signature": [
+        "email.open",
+        "pdf.extract",
+        "table.join",
+        "invoice.validate",
+        "tracker.upsert",
+        "slack.post",
+        "jira.create"
+      ]
+    },
+    {
+      "session_id": "u_1_uc2_2",
+      "workflow": "uc2",
+      "started_at": "2026-09-09T15:00:00+00:00",
+      "expected": "mined",
+      "signature": [
+        "email.open",
+        "pdf.extract",
+        "table.join",
+        "invoice.validate",
+        "tracker.upsert",
+        "slack.post",
+        "jira.create"
+      ]
+    },
+    {
+      "session_id": "u_1_uc2_3",
+      "workflow": "uc2",
+      "started_at": "2026-09-11T15:00:00+00:00",
+      "expected": "mined",
+      "signature": [
+        "email.open",
+        "pdf.extract",
+        "table.join",
+        "invoice.validate",
+        "tracker.upsert",
+        "slack.post",
+        "jira.create"
+      ]
+    },
+    {
+      "session_id": "u_1_uc2_4",
+      "workflow": "uc2",
+      "started_at": "2026-09-14T15:00:00+00:00",
+      "expected": "mined",
+      "signature": [
+        "email.open",
+        "pdf.extract",
+        "table.join",
+        "invoice.validate",
+        "tracker.upsert",
+        "slack.post",
+        "jira.create"
+      ]
+    },
+    {
+      "session_id": "u_1_uc2_5",
+      "workflow": "uc2",
+      "started_at": "2026-09-16T15:00:00+00:00",
+      "expected": "mined",
+      "signature": [
+        "email.open",
+        "pdf.extract",
+        "table.join",
+        "invoice.validate",
+        "tracker.upsert",
+        "slack.post",
+        "jira.create"
+      ]
+    },
+    {
+      "session_id": "u_1_uc2_6",
+      "workflow": "uc2",
+      "started_at": "2026-09-18T15:00:00+00:00",
+      "expected": "mined",
+      "signature": [
+        "email.open",
+        "pdf.extract",
+        "table.join",
+        "invoice.validate",
+        "tracker.upsert",
+        "slack.post",
+        "jira.create"
+      ]
+    },
+    {
+      "session_id": "u_1_uc2_7",
+      "workflow": "uc2",
+      "started_at": "2026-09-21T15:00:00+00:00",
+      "expected": "mined",
+      "signature": [
+        "email.open",
+        "pdf.extract",
+        "table.join",
+        "invoice.validate",
+        "tracker.upsert",
+        "slack.post",
+        "jira.create"
+      ]
+    },
+    {
+      "session_id": "u_1_uc2_8",
+      "workflow": "uc2",
+      "started_at": "2026-09-23T15:00:00+00:00",
+      "expected": "mined",
+      "signature": [
+        "email.open",
+        "pdf.extract",
+        "table.join",
+        "invoice.validate",
+        "tracker.upsert",
+        "slack.post",
+        "jira.create"
+      ]
+    },
+    {
+      "session_id": "u_1_uc2_9",
+      "workflow": "uc2",
+      "started_at": "2026-09-25T15:00:00+00:00",
+      "expected": "mined",
+      "signature": [
+        "email.open",
+        "pdf.extract",
+        "table.join",
+        "invoice.validate",
+        "tracker.upsert",
+        "slack.post",
+        "jira.create"
+      ]
+    },
+    {
+      "session_id": "u_1_decoy_a_1",
+      "workflow": "decoy_a",
+      "started_at": "2026-09-19T08:00:00+00:00",
+      "expected": "declined",
+      "signature": [
+        "file.download:csv",
+        "table.select",
+        "table.sort",
+        "export.csv"
+      ]
+    },
+    {
+      "session_id": "u_1_decoy_a_2",
+      "workflow": "decoy_a",
+      "started_at": "2026-09-19T09:00:00+00:00",
+      "expected": "declined",
+      "signature": [
+        "file.download:csv",
+        "table.select",
+        "table.sort",
+        "export.csv"
+      ]
+    },
+    {
+      "session_id": "u_1_decoy_a_3",
+      "workflow": "decoy_a",
+      "started_at": "2026-09-19T10:00:00+00:00",
+      "expected": "declined",
+      "signature": [
+        "file.download:csv",
+        "table.select",
+        "table.sort",
+        "export.csv"
+      ]
+    },
+    {
+      "session_id": "u_1_decoy_a_4",
+      "workflow": "decoy_a",
+      "started_at": "2026-09-19T11:00:00+00:00",
+      "expected": "declined",
+      "signature": [
+        "file.download:csv",
+        "table.select",
+        "table.sort",
+        "export.csv"
+      ]
+    },
+    {
+      "session_id": "u_1_decoy_a_5",
+      "workflow": "decoy_a",
+      "started_at": "2026-09-19T12:00:00+00:00",
+      "expected": "declined",
+      "signature": [
+        "file.download:csv",
+        "table.select",
+        "table.sort",
+        "export.csv"
+      ]
+    },
+    {
+      "session_id": "u_1_decoy_a_6",
+      "workflow": "decoy_a",
+      "started_at": "2026-09-19T13:00:00+00:00",
+      "expected": "declined",
+      "signature": [
+        "file.download:csv",
+        "table.select",
+        "table.sort",
+        "export.csv"
+      ]
+    },
+    {
+      "session_id": "u_1_decoy_b_1",
+      "workflow": "decoy_b",
+      "started_at": "2026-09-10T16:00:00+00:00",
+      "expected": "declined",
+      "signature": [
+        "file.open:csv",
+        "table.select",
+        "table.filter",
+        "chart.bar",
+        "file.save:html",
+        "web.navigate",
+        "web.click",
+        "file.copy",
+        "msg.send:email"
+      ]
+    },
+    {
+      "session_id": "u_1_decoy_b_2",
+      "workflow": "decoy_b",
+      "started_at": "2026-09-15T16:00:00+00:00",
+      "expected": "declined",
+      "signature": [
+        "file.open:csv",
+        "table.select",
+        "table.filter",
+        "doc.read:txt",
+        "doc.extract:params",
+        "table.join",
+        "table.groupby",
+        "table.cast",
+        "export.pdf"
+      ]
+    },
+    {
+      "session_id": "u_1_decoy_b_3",
+      "workflow": "decoy_b",
+      "started_at": "2026-09-20T16:00:00+00:00",
+      "expected": "declined",
+      "signature": [
+        "file.open:csv",
+        "table.select",
+        "table.filter",
+        "file.upload:json",
+        "web.fetch:html",
+        "web.extract:list",
+        "web.submit:form",
+        "table.dedupe",
+        "export.html"
+      ]
+    },
+    {
+      "session_id": "u_1_decoy_b_4",
+      "workflow": "decoy_b",
+      "started_at": "2026-09-24T16:00:00+00:00",
+      "expected": "declined",
+      "signature": [
+        "file.open:csv",
+        "table.select",
+        "table.filter",
+        "table.rename:cols",
+        "table.dropna",
+        "table.pivot:2col",
+        "chart.scatter",
+        "chart.line",
+        "export.csv"
+      ]
+    },
+    {
+      "session_id": "u_1_noise_1",
+      "workflow": "noise",
+      "started_at": "2026-09-07T18:00:00+00:00",
+      "expected": "declined",
+      "signature": []
+    },
+    {
+      "session_id": "u_1_noise_2",
+      "workflow": "noise",
+      "started_at": "2026-09-08T18:00:00+00:00",
+      "expected": "declined",
+      "signature": []
+    },
+    {
+      "session_id": "u_1_noise_3",
+      "workflow": "noise",
+      "started_at": "2026-09-09T18:00:00+00:00",
+      "expected": "declined",
+      "signature": []
+    },
+    {
+      "session_id": "u_1_noise_4",
+      "workflow": "noise",
+      "started_at": "2026-09-10T18:00:00+00:00",
+      "expected": "declined",
+      "signature": []
+    },
+    {
+      "session_id": "u_1_noise_5",
+      "workflow": "noise",
+      "started_at": "2026-09-11T18:00:00+00:00",
+      "expected": "declined",
+      "signature": []
+    },
+    {
+      "session_id": "u_1_noise_6",
+      "workflow": "noise",
+      "started_at": "2026-09-12T18:00:00+00:00",
+      "expected": "declined",
+      "signature": []
+    },
+    {
+      "session_id": "u_1_noise_7",
+      "workflow": "noise",
+      "started_at": "2026-09-13T18:00:00+00:00",
+      "expected": "declined",
+      "signature": []
+    },
+    {
+      "session_id": "u_1_noise_8",
+      "workflow": "noise",
+      "started_at": "2026-09-14T18:00:00+00:00",
+      "expected": "declined",
+      "signature": []
+    },
+    {
+      "session_id": "u_1_noise_9",
+      "workflow": "noise",
+      "started_at": "2026-09-15T18:00:00+00:00",
+      "expected": "declined",
+      "signature": []
+    }
+  ],
+  "counts": {
+    "sessions": 46,
+    "events": 1150,
+    "logs_only_events": 1129,
+    "by_workflow": {
+      "uc1": 3,
+      "uc3": 15,
+      "uc2": 9,
+      "decoy_a": 6,
+      "decoy_b": 4,
+      "noise": 9
+    }
+  }
+}
