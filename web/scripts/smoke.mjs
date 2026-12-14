@@ -28,6 +28,14 @@ const check = async (name, fn) => {
   }
 };
 const t = { timeout: 10000 };
+// Demo-mode "Connect" opens the mock site's consent page in a popup; click Allow there.
+const connectVia = async (button) => {
+  await button.waitFor(t);
+  await page.waitForFunction((el) => !el.disabled, await button.elementHandle(), t);
+  const [p] = await Promise.all([page.waitForEvent("popup", t), button.click()]);
+  await p.waitForLoadState();
+  await p.getByRole("button", { name: "Allow" }).click();
+};
 await check("plan: card shows what will be automated; approve needs permissions first", async () => {
   await page.goto(base + "/suggestions");
   await page.getByRole("heading", { name: "What will be automated" }).first().waitFor(t);
@@ -36,7 +44,11 @@ await check("plan: card shows what will be automated; approve needs permissions 
   await dialog.getByRole("list", { name: "What will be automated" }).waitFor(t);
   const build = dialog.getByRole("button", { name: /Grant \d+ permission|Approve and build/ });
   if (/Grant/.test(await build.innerText())) {
-    for (const btn of await dialog.getByRole("button", { name: "Connect" }).all()) await btn.click();
+    const pending = dialog.getByRole("button", { name: "Connect", exact: true }).and(page.locator(":not([disabled])"));
+    while (await pending.count()) {
+      await connectVia(pending.first());
+      await page.waitForTimeout(500);
+    }
   }
   await dialog.getByRole("button", { name: "Approve and build" }).click();
   await page.getByText("Gate passed").waitFor(t);
@@ -118,13 +130,22 @@ await check("onboarding: consent -> load demo history", async () => {
 await check("connected apps: connect and revoke", async () => {
   await page.goto(base + "/connectors");
   const slack = page.locator("[data-slot=card]", { hasText: "Slack" });
-  if (await slack.getByRole("button", { name: "Revoke" }).count()) await slack.getByRole("button", { name: "Revoke" }).click();
-  await slack.getByRole("button", { name: "Connect" }).click();
+  await slack.getByRole("button", { name: /^(Connect|Revoke)$/ }).waitFor(t); // list loaded
+  if (await slack.getByRole("button", { name: "Revoke" }).count()) {
+    await slack.getByRole("button", { name: "Revoke" }).click();
+    await slack.getByRole("button", { name: "Connect" }).waitFor(t);
+  }
+  await connectVia(slack.getByRole("button", { name: "Connect" }));
   await slack.getByRole("button", { name: "Revoke" }).waitFor(t);
   await slack.getByRole("button", { name: "Revoke" }).click();
   await slack.getByRole("button", { name: "Connect" }).waitFor(t);
 });
 await check("approvals: reject needs a reason, approve executes", async () => {
+  // approvals come from a confirmed run of the invoice tool on a mismatched invoice
+  await page.goto(base + "/tools/tool_invoice");
+  await page.getByRole("button", { name: "Dry run" }).click();
+  await page.getByRole("button", { name: "Confirm and run" }).click();
+  await page.getByText(/waiting for approval/).waitFor(t);
   await page.goto(base + "/approvals");
   const card = page.locator("[data-slot=card]").first();
   await card.getByRole("button", { name: "Approve" }).click();
